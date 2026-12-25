@@ -1467,8 +1467,8 @@ en:{
  app:'Charades',play:'Play',how:'How to play',settings:'Settings',resume:'Resume game',back:'Back',next:'Next',close:'Got it',home:'Home',
  help:'Help',mute:'Turn sound off',unmute:'Turn sound on',turnOf:(a,b)=>`Turn ${a} of ${b}`,wordOf:(a,b)=>`Word ${a} of ${b}`,
  s_who:'Who is playing?',s_style:'How will you play?',s_words:'Which words?',s_time:'Time and points',
- quick:'Quick start',quickSub:'Teams, act it out, 60 seconds, all categories',
- mode:'Way to play',teams:'Teams',teamsD:'Your team guesses while you perform',ffa:'Everyone for themselves',ffaD:'Performer and first correct guesser both score',solo:'Solo',soloD:'Guess the word from clues, alone',
+ quick:'Quick start',quickSub:'Teams, phone on forehead, 60 seconds, all categories',
+ mode:'Way to play',teams:'Teams',teamsD:'Take turns and score points for your team',ffa:'Everyone for themselves',ffaD:'No teams. Two players score for each correct word',solo:'Solo',soloD:'Guess the word from clues, alone',
  players:'Players',teamsH:'Teams',addPlayer:'Add player',addTeam:'Add team',rmTeam:'Remove team',shuffle:'Shuffle players into teams',player:n=>`Player ${n}`,kid:'Kid',
  move:n=>`Move ${n} to the next team`,remove:n=>`Remove ${n}`,colour:'Change colour and symbol',teamName:'Team name',
  v_team:n=>`${n} needs at least 2 players.`,v_ffa:'You need at least 3 players.',v_cat:'Pick at least one category.',v_diff:'Pick at least one difficulty.',
@@ -1479,8 +1479,8 @@ en:{
  free:'Free skips per turn',pen:'After the free skips',penY:'−1 point each',penN:'No penalty',soloN:'Number of words',soloTime:'Time per word',start:'Start game',
  est:(t,m)=>`${t} turns, about ${m} minutes`,
  uneven:'Teams have different numbers of players. Everyone still gets the same number of turns, and the team with the most points per turn wins.',
- passTo:'Pass the phone to',iam:n=>`I am ${n}`,noPeek:'Everyone else: no peeking!',
- begin:'Start',guessTeam:n=>`${n} guess.`,guessAll:'Everyone else guesses.',foreTeam:n=>`${n} give the clues.`,foreAll:'Everyone else gives clues.',kidNote:'Easy words and 15 extra seconds',
+ passTo:'Pass the phone to',iam:n=>`I am ${n}`,noPeek:'Everyone else: no peeking!',foreNoPeek:'You guess, so don’t peek at the words!',
+ begin:'Start',guessTeam:n=>`${n} guess.`,guessAll:'Everyone else guesses.',foreTeam:n=>`${n} act it out or explain it. You guess!`,foreAll:'Everyone else acts it out or explains it. You guess!',kidNote:'Easy words and 15 extra seconds',
  foreHow:'Hold the phone on your forehead, screen facing out. Tilt down for correct, up to skip.',foreCount:'Phone on your forehead!',foreHint:'Tilt down = correct, up = skip',
  correct:'Correct',skip:'Skip',pause:'Pause',paused:'Paused',cont:'Continue',endTurn:'End this turn',saveHome:'Save and go home',secs:'seconds left',
  freeLeft:n=>`${n} free`,minus:'−1 point',noPen:'free',forb:'Do not say',noForb:'No forbidden words. Just don’t say the answer!',whoGuessed:'Who guessed it?',nobody:'Nobody yet, go back',
@@ -1497,7 +1497,7 @@ en:{
  lang:'Language',sound:'Sound effects',vib:'Vibration',calm:'Less movement',tilt:'Tilt in Forehead',on:'On',off:'Off',custom:'Your own words',customD:n=>n===0?'No words yet':n===1?'1 word':`${n} words`,edit:'Edit',data:'Saved data',reset:'Delete everything saved',resetQ:'Delete everything?',resetD:'This removes players, your own words, scores and any game in progress from this device.',resetY:'Yes, delete',cancel:'Cancel',
  cw:'Word or phrase',cwPh:'For example: Grandpa’s old car',more:'Forbidden words and clues (optional)',forbN:n=>`Forbidden word ${n}`,clueN:n=>`Clue ${n}${n===1?' (hardest)':n===5?' (easiest)':''}`,sndOk:'Can be shown with sounds only',add:'Add word',save:'Save changes',del:n=>`Delete ${n}`,dupe:'You already have that word.',needWord:'Write a word first.',cwEmpty:'Add family names, inside jokes or the family dog. They become their own category.',deleted:'Word deleted',undo:'Undo',selfForb:'A forbidden word or clue contains the answer itself. Change it first.',
  noStore:'This browser is not saving data, so a refresh will lose the game.',
- h_mode:[['Teams','2 to 4 teams. One member performs, the rest of the team guesses.'],['Everyone for themselves','3 or more players take turns. When someone guesses right, tap their name. You both get a point.'],['Solo','Read clues and type the answer. Fewer clues give more points.']],
+ h_mode:[['Teams','2 to 4 teams take turns. In Forehead you guess and your team gives the clues. In the other styles you perform and your team guesses.'],['Everyone for themselves','3 or more players take turns. Each correct word gives a point to you and to the player who helped: the one who gave the best clue in Forehead, or who guessed it in the other styles.'],['Solo','Read clues and type the answer. Fewer clues give more points.']],
  h_players:[['Kid','This player only gets easy words and 15 extra seconds.'],['Turns','Everyone performs equally often, even if teams are uneven.'],['Symbol button','Moves a player to the next team.']],
  h_diff:[['Easy','Good from about age 6.'],['Medium','For most players.'],['Hard','Tricky words and ideas.'],['Kids','Always get easy words, whatever you pick here.']],
  h_cats:[['Categories','Pick as many as you like. The number shows how many words fit your choices.'],['Your own words','Add names and jokes only your family knows.']],
@@ -1505,15 +1505,15 @@ en:{
  h_rounds:[['Rounds','How many times each player performs.'],['Three-round challenge','This counts for each of the 3 parts.']],
  h_skip:[['Free skips','You can skip this many words per turn without losing points.'],['After that','Each extra skip costs 1 point, or nothing if you turn the penalty off.']],
  h_solo:[['Points','5 points with one clue, 4 with two, down to 1 with all five.'],['High score','One is saved for each game length.']],
- how_goal:'Goal',how_goalT:'Get others to guess as many words as you can. Most points wins.',
- how_turn:'Your turn',how_turnT:['Take the phone. Nobody else looks.','Read the rule, then press Start.','Show the word. Press Correct or Skip.','When time is up, check the list and pass the phone on.'],
+ how_goal:'Goal',how_goalT:'Guess as many words as you can while your friends act them out or explain them. Most points wins.',
+ how_turn:'Your turn',how_turnT:['Take the phone and press Start.','Hold it to your forehead, with the screen facing your friends.','They act out or explain the word. You guess.','Tilt down for correct or up to skip, or tap the buttons.','When time is up, check the list and pass the phone on.','In the other round styles it is the other way round: you see the word and the others guess.'],
  how_styles:'Round styles',how_score:'Scoring',how_scoreT:'Correct: 1 point. Two free skips per turn, then −1 each. You can change this.',how_gest:'Common gestures',
  gest:[['Number of words','Hold up that many fingers.'],['Number of syllables','Lay that many fingers on your arm.'],['Sounds like','Tug your ear.'],['Movie','Crank an old film camera.'],['Book','Open your hands like a book.']],
  styles:{a:['Act it out','Only move: no talking, no sounds and no pointing at things.','Cat: lick your paw and stretch.'],
   x:['Explain it','Describe it, but never say the answer or the forbidden words.','Cat: “A pet that purrs.”'],
   o:['One word','You get one single word as a clue for each card.','Cat: “Whiskers!”'],
   s:['Sounds only','Make noises or hum: no words and no gestures.','Cat: “Miaow!”'],
-  f:['Forehead','Hold the phone to your forehead and guess from the others’ clues.','They say “It purrs!” You say “Cat!”'],
+  f:['Forehead','Hold the phone to your forehead. Your friends see the word and act it out or explain it. You guess!','They lick a pretend paw or say “A pet with whiskers.” You say “Cat!”'],
   ch:['Three-round challenge','The same words three times: explain, then one word, then act.','Remember the words from last time!'],
   mix:['Mix','A surprise style every turn.','']},
  cat:{animals:'Animals',food:'Food and drink',jobs:'Jobs',sports:'Sports and hobbies',actions:'Everyday actions',movies:'Movies and TV',places:'Places',home:'Things at home',feelings:'Feelings',fairy:'Fairy tales and fantasy',xmas:'Christmas and holidays',norway:'Norway',silly:'Silly situations',custom:'Your own words'},
@@ -1523,8 +1523,8 @@ no:{
  app:'Mimeleken',play:'Spill',how:'Slik spiller du',settings:'Innstillinger',resume:'Fortsett spillet',back:'Tilbake',next:'Neste',close:'Skjønner',home:'Hjem',
  help:'Hjelp',mute:'Slå av lyden',unmute:'Slå på lyden',turnOf:(a,b)=>`Tur ${a} av ${b}`,wordOf:(a,b)=>`Ord ${a} av ${b}`,
  s_who:'Hvem er med?',s_style:'Hvordan vil dere spille?',s_words:'Hvilke ord?',s_time:'Tid og poeng',
- quick:'Hurtigstart',quickSub:'Lag, miming, 60 sekunder, alle kategorier',
- mode:'Spillemåte',teams:'Lag',teamsD:'Laget gjetter mens du opptrer',ffa:'Alle mot alle',ffaD:'Den som opptrer og den som gjetter først, får poeng',solo:'Alene',soloD:'Gjett ordet ut fra ledetråder',
+ quick:'Hurtigstart',quickSub:'Lag, telefonen i panna, 60 sekunder, alle kategorier',
+ mode:'Spillemåte',teams:'Lag',teamsD:'Bytt på og samle poeng til laget',ffa:'Alle mot alle',ffaD:'Ingen lag. To spillere får poeng for hvert riktige ord',solo:'Alene',soloD:'Gjett ordet ut fra ledetråder',
  players:'Spillere',teamsH:'Lag',addPlayer:'Legg til spiller',addTeam:'Legg til lag',rmTeam:'Fjern lag',shuffle:'Trekk tilfeldige lag',player:n=>`Spiller ${n}`,kid:'Barn',
  move:n=>`Flytt ${n} til neste lag`,remove:n=>`Fjern ${n}`,colour:'Bytt farge og symbol',teamName:'Lagnavn',
  v_team:n=>`${n} trenger minst 2 spillere.`,v_ffa:'Dere må være minst 3 spillere.',v_cat:'Velg minst én kategori.',v_diff:'Velg minst én vanskelighetsgrad.',
@@ -1535,8 +1535,8 @@ no:{
  free:'Gratis pass per tur',pen:'Etter de gratis passene',penY:'−1 poeng per pass',penN:'Ingen straff',soloN:'Antall ord',soloTime:'Tid per ord',start:'Start spillet',
  est:(t,m)=>`${t} turer, omtrent ${m} minutter`,
  uneven:'Lagene har ulikt antall spillere. Alle får likevel like mange turer, og laget med flest poeng per tur vinner.',
- passTo:'Gi telefonen til',iam:n=>`Jeg er ${n}`,noPeek:'Alle andre: ikke kikk!',
- begin:'Start',guessTeam:n=>`${n} gjetter.`,guessAll:'Alle andre gjetter.',foreTeam:n=>`${n} gir hint.`,foreAll:'Alle andre gir hint.',kidNote:'Lette ord og 15 sekunder ekstra',
+ passTo:'Gi telefonen til',iam:n=>`Jeg er ${n}`,noPeek:'Alle andre: ikke kikk!',foreNoPeek:'Du skal gjette, så ikke kikk på ordene!',
+ begin:'Start',guessTeam:n=>`${n} gjetter.`,guessAll:'Alle andre gjetter.',foreTeam:n=>`${n} mimer eller forklarer. Du gjetter!`,foreAll:'Alle andre mimer eller forklarer. Du gjetter!',kidNote:'Lette ord og 15 sekunder ekstra',
  foreHow:'Hold telefonen mot panna med skjermen ut. Vipp ned for riktig, opp for pass.',foreCount:'Telefonen i panna!',foreHint:'Vipp ned = riktig, opp = pass',
  correct:'Riktig',skip:'Pass',pause:'Pause',paused:'Pause',cont:'Fortsett',endTurn:'Avslutt turen',saveHome:'Lagre og gå hjem',secs:'sekunder igjen',
  freeLeft:n=>`${n} gratis`,minus:'−1 poeng',noPen:'gratis',forb:'Ikke si',noForb:'Ingen forbudte ord. Bare ikke si svaret!',whoGuessed:'Hvem gjettet det?',nobody:'Ingen ennå, gå tilbake',
@@ -1553,7 +1553,7 @@ no:{
  lang:'Språk',sound:'Lydeffekter',vib:'Vibrering',calm:'Mindre bevegelse',tilt:'Vipping i «I panna»',on:'På',off:'Av',custom:'Egne ord',customD:n=>n===0?'Ingen ord ennå':`${n} ord`,edit:'Rediger',data:'Lagrede data',reset:'Slett alt som er lagret',resetQ:'Slette alt?',resetD:'Dette fjerner spillere, egne ord, rekorder og et eventuelt påbegynt spill fra denne enheten.',resetY:'Ja, slett',cancel:'Avbryt',
  cw:'Ord eller uttrykk',cwPh:'For eksempel: Bestefars gamle bil',more:'Forbudte ord og ledetråder (valgfritt)',forbN:n=>`Forbudt ord ${n}`,clueN:n=>`Ledetråd ${n}${n===1?' (vanskeligst)':n===5?' (lettest)':''}`,sndOk:'Kan vises med bare lyder',add:'Legg til',save:'Lagre endringer',del:n=>`Slett ${n}`,dupe:'Du har allerede det ordet.',needWord:'Skriv et ord først.',cwEmpty:'Legg til navn, interne vitser eller familiens hund. De får sin egen kategori.',deleted:'Ordet er slettet',undo:'Angre',selfForb:'Et forbudt ord eller en ledetråd inneholder selve svaret. Endre det først.',
  noStore:'Denne nettleseren lagrer ikke data, så spillet forsvinner hvis siden lastes på nytt.',
- h_mode:[['Lag','2 til 4 lag. Én opptrer, og resten av laget gjetter.'],['Alle mot alle','3 eller flere spillere bytter på. Trykk på navnet til den som gjetter riktig. Da får begge poeng.'],['Alene','Les ledetråder og skriv svaret. Færre ledetråder gir flere poeng.']],
+ h_mode:[['Lag','2 til 4 lag bytter på. I «I panna» gjetter du mens laget gir hint. I de andre rundetypene opptrer du mens laget gjetter.'],['Alle mot alle','3 eller flere spillere bytter på. Hvert riktige ord gir poeng til deg og den som hjalp deg: den som ga det beste hintet i «I panna», eller den som gjettet ordet i de andre rundetypene.'],['Alene','Les ledetråder og skriv svaret. Færre ledetråder gir flere poeng.']],
  h_players:[['Barn','Denne spilleren får bare lette ord og 15 sekunder ekstra.'],['Turer','Alle opptrer like mange ganger, selv om lagene er ulike.'],['Symbolknappen','Flytter en spiller til neste lag.']],
  h_diff:[['Lett','Passer fra rundt 6 år.'],['Middels','For de fleste.'],['Vanskelig','Kinkige ord og begreper.'],['Barn','Får alltid lette ord, uansett hva dere velger her.']],
  h_cats:[['Kategorier','Velg så mange dere vil. Tallet viser hvor mange ord som passer til valgene.'],['Egne ord','Legg til navn og vitser bare familien kjenner.']],
@@ -1561,15 +1561,15 @@ no:{
  h_rounds:[['Runder','Hvor mange ganger hver spiller opptrer.'],['Tre runder','Gjelder for hver av de 3 delene.']],
  h_skip:[['Gratis pass','Så mange ord kan du hoppe over per tur uten å miste poeng.'],['Etter det','Hvert ekstra pass koster 1 poeng, eller ingenting hvis dere slår av straffen.']],
  h_solo:[['Poeng','5 poeng med én ledetråd, 4 med to, og ned til 1 med alle fem.'],['Rekord','Det lagres én rekord for hver spillengde.']],
- how_goal:'Målet',how_goalT:'Få de andre til å gjette så mange ord som mulig. Flest poeng vinner.',
- how_turn:'Din tur',how_turnT:['Ta telefonen. Ingen andre får se.','Les regelen og trykk Start.','Vis frem ordet. Trykk Riktig eller Pass.','Når tiden er ute: Sjekk listen og gi telefonen videre.'],
+ how_goal:'Målet',how_goalT:'Gjett så mange ord du kan mens vennene dine mimer eller forklarer. Flest poeng vinner.',
+ how_turn:'Din tur',how_turnT:['Ta telefonen og trykk Start.','Hold den mot panna med skjermen mot de andre.','De mimer eller forklarer ordet. Du gjetter.','Vipp ned for riktig eller opp for pass, eller trykk på knappene.','Når tiden er ute: Sjekk listen og gi telefonen videre.','I de andre rundetypene er det omvendt: Du ser ordet, og de andre gjetter.'],
  how_styles:'Rundetyper',how_score:'Poeng',how_scoreT:'Riktig: 1 poeng. To gratis pass per tur, deretter −1 for hvert. Dette kan dere endre.',how_gest:'Vanlige tegn',
  gest:[['Antall ord','Hold opp like mange fingre.'],['Antall stavelser','Legg like mange fingre på armen.'],['Høres ut som','Dra deg i øret.'],['Film','Sveiv på et gammelt filmkamera.'],['Bok','Åpne hendene som en bok.']],
  styles:{a:['Mim','Bruk bare kroppen: ingen ord, ingen lyder og ingen peking på ting.','Katt: Slikk på poten og strekk deg.'],
   x:['Forklar','Beskriv ordet, men si aldri svaret eller de forbudte ordene.','Katt: «Et kjæledyr som maler.»'],
   o:['Ett ord','Du får bare gi ett eneste ord som hint per kort.','Katt: «Værhår!»'],
   s:['Bare lyder','Lag lyder eller nynn: ingen ord og ingen bevegelser.','Katt: «Mjau!»'],
-  f:['I panna','Hold telefonen mot panna og gjett ut fra hintene du får.','De sier «Den maler!» Du sier «Katt!»'],
+  f:['I panna','Hold telefonen mot panna. Vennene dine ser ordet og mimer eller forklarer det. Du gjetter!','De slikker på en liksompote eller sier «Et kjæledyr med værhår.» Du sier «Katt!»'],
   ch:['Tre runder','De samme ordene tre ganger: forklar, så ett ord, så mim.','Husk ordene fra forrige runde!'],
   mix:['Miks','En ny overraskelse hver tur.','']},
  cat:{animals:'Dyr',food:'Mat og drikke',jobs:'Yrker',sports:'Sport og hobbyer',actions:'Hverdagsting vi gjør',movies:'Film og TV',places:'Steder',home:'Ting hjemme',feelings:'Følelser',fairy:'Eventyr og fantasi',xmas:'Jul og høytider',norway:'Norge',silly:'Tullete situasjoner',custom:'Egne ord'},
@@ -1589,7 +1589,7 @@ const uid=()=>Date.now().toString(36)+rnd(1e6).toString(36);
 const KEY='charades.v1';
 const fresh=()=>({
   settings:{lang:/^(no|nb|nn)/i.test(navigator.language||'')?'no':'en',sound:true,vib:true,calm:false,tilt:true},
-  setup:{mode:'teams',style:'a',cats:CATS.map(c=>c[0]).filter(c=>c!=='custom'),diff:['e','m'],time:60,rounds:2,free:2,pen:1,soloN:5,soloTime:0},
+  v:2,setup:{mode:'teams',style:'f',cats:CATS.map(c=>c[0]).filter(c=>c!=='custom'),diff:['e','m'],time:60,rounds:2,free:2,pen:1,soloN:5,soloTime:0},
   teams:[{name:'',col:'star'},{name:'',col:'heart'}],
   players:[0,1,0,1].map((t,i)=>({id:'p'+i,name:'',kid:false,team:t})),
   custom:[],recent:{en:[],no:[]},high:{},game:null});
@@ -1601,6 +1601,7 @@ let S=fresh(), storeOK=true;
       S={...f,...d,settings:{...f.settings,...d.settings},setup:{...f.setup,...d.setup},recent:{...f.recent,...d.recent}};
       if(!Array.isArray(S.players)||!Array.isArray(S.teams)||S.teams.length<2){S.players=f.players;S.teams=f.teams}
       if(!Array.isArray(S.custom))S.custom=[];
+      if(!d.v&&S.setup.style==='a')S.setup.style='f';
     }
     localStorage.setItem(KEY+'.t','1');localStorage.removeItem(KEY+'.t');
   }catch(e){storeOK=false}
@@ -1761,7 +1762,7 @@ V.how=()=>{const t=L();return `<div class="screen doc" data-field="#86caff">${to
  <h1 tabindex="-1">${t.how}</h1>
  <div class="panel"><h2>${t.how_goal}</h2><p>${t.how_goalT}</p></div>
  <div class="panel"><h2>${t.how_turn}</h2><ol style="margin:0;padding-left:1.3em">${t.how_turnT.map(x=>`<li>${x}</li>`).join('')}</ol></div>
- <h2>${t.how_styles}</h2><div class="styles">${['a','x','o','s','f','ch'].map(k=>`<div class="panel">${mime(k)}<div><h3>${t.styles[k][0]}</h3><p>${t.styles[k][1]}</p><p><i>${t.styles[k][2]}</i></p></div></div>`).join('')}</div>
+ <h2>${t.how_styles}</h2><div class="styles">${['f','a','x','o','s','ch'].map(k=>`<div class="panel">${mime(k)}<div><h3>${t.styles[k][0]}</h3><p>${t.styles[k][1]}</p><p><i>${t.styles[k][2]}</i></p></div></div>`).join('')}</div>
  <div class="panel"><h2>${t.how_score}</h2><p>${t.how_scoreT}</p></div>
  <h2>${t.how_gest}</h2><dl class="gest">${t.gest.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
  <button class="btn main big" data-a="setup">${t.play}</button></div>`};
@@ -1820,7 +1821,7 @@ const S_={
      ${S.players.filter(p=>p.team===i).map(pl).join('')}
      ${S.players.length<20?`<button class="btn small" data-a="addP" data-v="${i}">+ ${t.addPlayer}</button>`:''}</div>`).join('')
     +`<button class="btn" data-a="shuffle">${t.shuffle}</button>`+(S.teams.length<4?`<button class="btn line" data-a="addT">+ ${t.addTeam}</button>`:''))}`},
- style(){const t=L();return `<div class="sec">${['a','x','o','s','f','ch','mix'].map(k=>`<button class="tile" data-a="style" data-v="${k}" aria-pressed="${S.setup.style===k}">${mime(k)}<span><b>${t.styles[k][0]}</b>${t.styles[k][1]}</span><span class="tick">${IC.tick}</span></button>`).join('')}</div>`},
+ style(){const t=L();return `<div class="sec">${['f','a','x','o','s','ch','mix'].map(k=>`<button class="tile" data-a="style" data-v="${k}" aria-pressed="${S.setup.style===k}">${mime(k)}<span><b>${t.styles[k][0]}</b>${t.styles[k][1]}</span><span class="tick">${IC.tick}</span></button>`).join('')}</div>`},
  words(){const t=L(),s=S.setup;return sec(t.diff,'diff',`<div class="seg" role="group">${['e','m','h'].map(d=>`<button data-a="diff" data-v="${d}" aria-pressed="${s.diff.includes(d)}">${s.diff.includes(d)?'✓ ':''}${t[d]}</button>`).join('')}</div>`)
   +sec(t.cats,'cats',`<div class="row"><button class="btn small" data-a="cats" data-v="all">${t.all}</button><button class="btn small" data-a="cats" data-v="none">${t.none}</button></div>
    <div class="cats">${CATS.map(([k,em,c])=>`<button class="tile" style="--c:${c}" data-a="cat" data-v="${k}" aria-pressed="${s.cats.includes(k)}"><span class="em" aria-hidden="true">${em}</span><b>${t.cat[k]}</b><span>${countFor(k)}</span><span class="tick">${IC.tick}</span></button>`).join('')}</div>
@@ -1852,7 +1853,7 @@ const gameTop=g=>`<div class="top">${leave.replace('"Home"','"'+L().home+'"')}<d
 V_G.pass=g=>{const t=L(),u=g.turn,n=esc(g.players[u.p].name);return `<div class="screen pass" data-field="${sideCol(g,u.side).hex}">${gameTop(g)}
  <div class="grow stack center"><p class="lead">${t.passTo}</p><h1 class="name" tabindex="-1">${n}</h1>
  ${g.mode==='teams'?`<span class="tag"><span class="sym" aria-hidden="true">${sideCol(g,u.side).sym}</span>${esc(sname(g,u.side))}</span>`:''}${mime('a')}
- <p class="lead">${t.noPeek}</p></div>
+ <p class="lead">${u.style==='f'?t.foreNoPeek:t.noPeek}</p></div>
  <button class="btn main big wide" data-a="iam">${t.iam(n)}</button></div>`};
 V_G.ready=g=>{const t=L(),u=g.turn,fo=u.style==='f',tm=g.mode==='teams',me=esc(sname(g,u.side));return `<div class="screen ready" data-field="${sideCol(g,u.side).hex}">${gameTop(g)}
  <div class="grow stack center">${mime(u.style)}<h1 tabindex="-1">${t.styles[u.style][0]}</h1><p class="lead">${fo?t.foreHow:t.styles[u.style][1]}</p>
@@ -2186,7 +2187,7 @@ const A={
  diff(v){const d=S.setup.diff;S.setup.diff=['e','m','h'].filter(x=>x===v?!d.includes(x):d.includes(x));save();render()},
  cat(v){const c=S.setup.cats;S.setup.cats=CATS.map(x=>x[0]).filter(x=>x===v?!c.includes(x):c.includes(x));save();render()},
  cats(v){S.setup.cats=v==='all'?CATS.map(c=>c[0]):[];save();render()},
- help(v){const t=L(),rows=v==='style'?['a','x','o','s','f','ch','mix'].map(k=>[t.styles[k][0],t.styles[k][1]+(t.styles[k][2]?` <i>${t.styles[k][2]}</i>`:'')]):t['h_'+v];
+ help(v){const t=L(),rows=v==='style'?['f','a','x','o','s','ch','mix'].map(k=>[t.styles[k][0],t.styles[k][1]+(t.styles[k][2]?` <i>${t.styles[k][2]}</i>`:'')]):t['h_'+v];
    dialog(`<h2>${{mode:t.mode,players:t.players,style:t.style,diff:t.diff,cats:t.cats,time:t.time,rounds:t.rounds,skip:t.skip,solo:t.solo}[v]}</h2><dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><button class="btn main wide" data-a="closeDlg">${t.close}</button>`)},
  closeDlg(){closeDlg()},
  askReset(){const t=L();dialog(`<h2>${t.resetQ}</h2><p style="margin-bottom:18px">${t.resetD}</p><div class="stack"><button class="btn main" data-a="reset">${t.resetY}</button><button class="btn" style="background:var(--wash)" data-a="closeDlg">${t.cancel}</button></div>`)},
